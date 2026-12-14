@@ -26,6 +26,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .section-links a{flex:none;display:flex;align-items:center;color:#1e1e1e;background:#fff;font-size:13px;text-decoration:none;padding:11px 14px}
 .section-links a:first-child{margin-inline-end:auto;font-family:"Inter Tight",sans-serif;font-size:16px;font-weight:600}
 .section-links a:hover{background:var(--accent)}
+.section-links a.hot{background:var(--accent);color:#fff;font-weight:600}
+.section-links a.hot:hover{background:#c23a9a}
 .hero{position:relative;padding-block:74px 60px}
 .hero-code{display:none}
 h1,h2,h3{font-family:"Inter Tight",sans-serif;font-weight:500;letter-spacing:-.02em;overflow-wrap:break-word;text-wrap:balance}
@@ -123,7 +125,7 @@ footer p+p{margin-top:17px}
     <a href="#about">Why me</a>
     <a href="#workflows">Workflows</a>
     <a href="#simulation">Rehearsal</a>
-    <a href="#finding">Finding</a>
+    <a href="#finding" class="hot">Something cool I found</a>
     <a href="#attacks">Attacks</a>
     <a href="#appendix">Appendix</a>
   </div>
@@ -203,7 +205,7 @@ footer p+p{margin-top:17px}
     <p>Then I labelled 30 of the generated messages by hand, picked at random with extra weight on nicknames, two-part messages and shuttles. Where a message needed any system, my labels name 2.6 on average; the generator's name 1.3. A student asking what's on today usually also wants their own calendar, and the generator never counts that. Against my labels, Jev's yes/no questions at 0.3 found 66% of the systems I named while showing the model 2.8 systems, against 58% for the systems the keyword router acts on. The clearest misses were nicknames again: "Nelson" for the gym and "the Blue Room" for the caf&eacute;.</p>
   </section>
   <section id="finding" aria-labelledby="finding-heading">
-    <h2 id="finding-heading">Something your docs don't cover: overlapping options split the answer</h2>
+    <h2 id="finding-heading">Something cool I found: overlapping options split the answer</h2>
     <div class="terminal tldr"><div class="terminal-title">TL;DR</div><div class="terminal-body"><p>If two options in a Choice question mean the same thing, Jev splits its probability between them, even when it's sure of the answer. On 181 news headlines Jev was sure about, the top option fell from 0.99 to 0.60 with three labels for the right topic, while the three together still added up to 0.99. Your docs say to act on the top option's probability, so a router built that way holds back on easy questions. Writing option descriptions that exclude each other fixes it. Telling Jev to pick one doesn't.</p></div></div>
     <p>It shows up on a real menu. Brown.AI has 114 tools across 28 systems, 10 of them simulated for demos. Asked as one Choice over <a href="#router">my 78 test questions</a>, at a 0.8 threshold, acting on the top tool routed 41% of them; acting on the summed probability of each system routed 60%, with wrong actions going from 1.3% to 2.6%. Tools that overlap, like dining and sim-dining or the 12 transit tools, are enough to cause it. Since confidence is computed from the top probability, thresholds on confidence drop the same way.</p>
     <p>Qwen2.5-7B, scored the same way on Brown's cluster, doesn't do this: it commits to one synonym and stays at 0.93 or above. So it may be specific to Jev rather than common to every model-based classifier, though I've only compared one other model. Both runs reproduced within 0.01.</p>
