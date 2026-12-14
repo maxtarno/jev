@@ -88,6 +88,9 @@ figure img{display:block;width:100%;max-width:100%;height:auto}
 .week-row h3{font-size:28px;margin:0}
 .week-row p{font-size:16px;margin:0}
 .week-row .week-label{font:400 13px/1.6 var(--mono);padding-top:4px}
+.week-body p+p.why{margin-top:12px}
+.week-row p.why{font-size:14px;opacity:.85}
+.why .src{font:400 12px/1.6 var(--mono);display:block;margin-top:6px}
 .week-leader{align-self:start;height:0;border-bottom:2px dotted var(--ink);margin-top:15px}
 .workflows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
 .workflow,.proposal{min-width:0;border:2px solid var(--ink);background:var(--card)}
@@ -103,10 +106,10 @@ footer p+p{margin-top:17px}
 @media(min-width:901px){.section-links{position:sticky;top:0}}
 @media(min-width:1101px){.hero-code{display:block;position:absolute;inset-inline-start:-22px;top:75px;writing-mode:vertical-rl;font:400 10px/1 var(--mono);white-space:nowrap}}
 @media(max-width:1100px){.section-links a{padding-inline:10px}}
-@media(max-width:900px){html{scroll-padding-top:20px}.section-links .page-width{flex-wrap:wrap}.section-links a:first-child{margin-inline-end:0}.hero{padding-top:56px}.key-figures{grid-template-columns:repeat(2,minmax(0,1fr))}.finding{grid-template-columns:minmax(0,1fr);gap:24px}.proposals{grid-template-columns:minmax(0,1fr)}.proposal p{max-width:70ch}.comparison{font-size:14px}.week-row{grid-template-columns:6.8em minmax(0,1fr);gap:14px 24px}.week-row>p:last-child{grid-column:2}.week-leader{display:none}}
+@media(max-width:900px){html{scroll-padding-top:20px}.section-links .page-width{flex-wrap:wrap}.section-links a:first-child{margin-inline-end:0}.hero{padding-top:56px}.key-figures{grid-template-columns:repeat(2,minmax(0,1fr))}.finding{grid-template-columns:minmax(0,1fr);gap:24px}.proposals{grid-template-columns:minmax(0,1fr)}.proposal p{max-width:70ch}.comparison{font-size:14px}.week-row{grid-template-columns:6.8em minmax(0,1fr);gap:14px 24px}.week-row>p:last-child,.week-row>.week-body{grid-column:2}.week-leader{display:none}}
 @media(max-width:600px){.page-width{width:calc(100% - 32px)}.section-links a{font-size:12px;padding:9px 10px}.section-links a:first-child{font-size:14px}.hero{padding-block:44px 38px}h1{margin-bottom:25px}.masthead{gap:8px;margin-bottom:25px}.leader{min-width:16px}.dek{font-size:16px;margin-bottom:28px}.key-figures{gap:12px}.key-figure .terminal-title{padding-inline:8px}.key-figure .terminal-body{padding:17px 10px}.figure-caption{font-size:12px}.terminal-body{padding:16px;font-size:14px}main>section{padding:38px 16px}.bar-row{grid-template-columns:minmax(0,1fr) 2ch;gap:6px 12px}.bar-label{grid-column:1/-1;font-size:16px}.bar-track{height:19px}.bar-count{font-size:14px}.bars{gap:19px}.finding{padding:18px;gap:22px}.request .terminal-body{padding:12px}.comparison th:first-child,.scoreboard th:first-child,.scoreboard th:nth-child(2){width:auto}.caption,figcaption{font-size:14px}.card-label{padding-inline:18px}.card-body{padding:22px 18px}footer{padding-block:26px 35px}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;border-bottom:1px solid var(--ink);padding-block:12px}.stack td{display:flow-root;border:0;padding:4px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;font-family:var(--mono);font-size:12px}.stack td:empty{display:none}}
-@media(max-width:600px){.week-row{grid-template-columns:minmax(0,1fr);gap:12px}.week-row>p:last-child{grid-column:auto}.workflows{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.week-row{grid-template-columns:minmax(0,1fr);gap:12px}.week-row>p:last-child,.week-row>.week-body{grid-column:auto}.workflows{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -145,19 +148,19 @@ footer p+p{margin-top:17px}
         <p class="week-label">week_01</p>
         <h3>Cost audits</h3>
         <span class="week-leader" aria-hidden="true"></span>
-        <p>Take two or three customer or prospect workflows, measure which LLM calls move to Jev with the method on this page, and write each up as a case study draft.</p>
+        <div class="week-body"><p>Take two or three customer or prospect workflows, measure which LLM calls move to Jev with the method on this page, and write each up as a case study draft.</p><p class="why">Why it matters to you: your enterprise page shows three customer stories against a claim that a third of the Fortune 500 use Jev, and the one TypeSafe published, Jack &amp; Jill (88% cheaper, about $500K a year saved against Gemini), is the kind of number a buyer asks for. Cloudflare and Perplexity now market head-to-head wins over Jev, and Artificial Analysis ranks it 13th of 23 on its Decision Index. A measured audit on a customer's own workload is a comparison a rival can't publish. It's also the work your Forward Deployed Engineer posting describes: baselines, precision and recall, thresholds and failure analysis. <span class="src">Sources: <a href="https://typesafe.ai/enterprise">enterprise page</a> · <a href="https://typesafe.ai/blog/jack-jill-jev-case-study">Jack &amp; Jill</a> · <a href="https://openrouter.ai/typesafe/jev-1.14">Decision Index</a> · <a href="https://jobs.ashbyhq.com/typesafe-ai">FDE posting</a></span></p></div>
       </div>
       <div class="week-row">
         <p class="week-label">week_02</p>
         <h3>Integration guide</h3>
         <span class="week-leader" aria-hidden="true"></span>
-        <p>Turn the option-overlap finding and the redefinition attack into a customer guide on writing criteria and setting thresholds, with an eval set they can run.</p>
+        <div class="week-body"><p>Turn the option-overlap finding and the redefinition attack into a customer guide on writing criteria and setting thresholds, with an eval set they can run.</p><p class="why">Why it matters to you: of the 149 complaints and requests I catalogued from your Discord, question design and adoption guidance tied for second (18). Allie spent two announcements in early November teaching decomposition, multi-intent questions and how to read confidence. A user told Fortune you "need to shape questions and prompts different from traditional LLMs." The Developer Advocate role has been open since September 17, and this guide is the content it would write first. <span class="src">Sources: <a href="#appendix">Discord catalogue</a> · <a href="https://jobs.ashbyhq.com/typesafe-ai">Developer Advocate posting</a></span></p></div>
       </div>
       <div class="week-row">
         <p class="week-label">week_03</p>
         <h3>GTM ops on Jev</h3>
         <span class="week-leader" aria-hidden="true"></span>
-        <p>Route inbound, triage support and score leads with Jev itself, with a robustness check rerun on every release, and help route zero-data-retention, BAA and billing requests to the right owners.</p>
+        <div class="week-body"><p>Route inbound, triage support and score leads with Jev itself, with a robustness check rerun on every release, and help route zero-data-retention, BAA and billing requests to the right owners.</p><p class="why">Why it matters to you: billing, credits and payments is the largest theme in that Discord catalogue (23 of 149), and enterprise privacy and compliance asks, from ZDR and BAAs to SLAs and data location, tie for second (18). Each is revenue or an enterprise evaluation waiting on a reply. In September you told a builder whose privacy email had gone unanswered that the team was under-resourced, and Harmonic still counts two people in sales and one in customer success. Running that queue on Jev also gives you a story about Jev running your own operations. <span class="src">Sources: <a href="#appendix">Discord catalogue</a> · <a href="https://typesafe.ai/pricing">pricing and Custom plan</a></span></p></div>
       </div>
     </div>
   </section>
@@ -302,7 +305,7 @@ footer p+p{margin-top:17px}
 <li class="bar-row"><span class="bar-label">Pricing structure (no caching, no usage API)</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:40%"></span></span><span class="bar-count">10</span></li>
 <li class="bar-row"><span class="bar-label">Data residency, zero retention, closed weights</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:40%"></span></span><span class="bar-count">10</span></li>
     </ul>
-    <p class="caption">Approximate counts of distinct items, public sources, collected 13 Dec 2026. The praise is consistent too: fast, cheap, a well-designed API, and strong as the first stage of a cascade. Your Discord help, feature and support channels (read 13 Dec 2026) rank different problems first: billing and credits, then enterprise privacy and compliance, then how to phrase questions.</p>
+    <p class="caption">Approximate counts of distinct items, public sources, collected 13 Dec 2026. The praise is consistent too: fast, cheap, a well-designed API, and strong as the first stage of a cascade. Your Discord help, feature and support channels (read 13 Dec 2026) rank different problems first. Of 149 distinct complaints and requests: billing and credits 23, enterprise privacy and compliance 18, how to phrase questions 18.</p>
     <div class="table-note">
 <table class="stack scoreboard" aria-labelledby="appendix-heading"><thead><tr><th scope="col">Report</th><th scope="col">On jev-1.14.0</th><th scope="col">Evidence</th></tr></thead><tbody><tr><td data-l="Report">Fair die always lands on &quot;1&quot;</td><td data-l="On jev-1.14.0">Holds, smaller</td><td data-l="Evidence">Picks &quot;1&quot; every time at p 0.28 vs 0.17 fair; coin always heads at 0.57</td></tr>
 <tr><td data-l="Report">0.9+ confidence bucket over-confident (GitHub triage)</td><td data-l="On jev-1.14.0">Holds</td><td data-l="Evidence">Reported confidence 0.987, accuracy 0.817 (n=164); worth re-checking with the selected option&#x27;s probability</td></tr>
